@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "sklearn_version": "1.9.1",
+  "splits": {
+    "train": {
+      "rows": 7000,
+      "failures": 237,
+      "failure_rate": 0.03386
+    },
+    "val": {
+      "rows": 1500,
+      "failures": 51,
+      "failure_rate": 0.034
+    },
+    "test": {
+      "rows": 1500,
+      "failures": 51,
+      "failure_rate": 0.034
+    }
+  }
+}

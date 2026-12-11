@@ -1,0 +1,81 @@
+{
+  "n_rows": 10000,
+  "n_cols": 14,
+  "total_missing": 0,
+  "duplicate_rows": 0,
+  "duplicate_udi": 0,
+  "repeated_product_id": 0,
+  "n_failures": 339,
+  "failure_rate": 0.0339,
+  "failure_by_type": [
+    {
+      "type": "H",
+      "count": 1003,
+      "sum": 21,
+      "mean": 0.02094
+    },
+    {
+      "type": "L",
+      "count": 6000,
+      "sum": 235,
+      "mean": 0.03917
+    },
+    {
+      "type": "M",
+      "count": 2997,
+      "sum": 83,
+      "mean": 0.02769
+    }
+  ],
+  "mode_flag_counts": {
+    "twf": 46,
+    "hdf": 115,
+    "pwf": 95,
+    "osf": 98,
+    "rnf": 19
+  },
+  "failure_without_flag": 9,
+  "flag_without_failure": 18,
+  "rule_hdf": {
+    "flag_total": 115,
+    "rule_and_flag": 115,
+    "rule_only": 0
+  },
+  "rule_pwf": {
+    "flag_total": 95,
+    "rule_and_flag": 95,
+    "rule_only": 0
+  },
+  "rule_osf": {
+    "flag_total": 98,
+    "rule_and_flag": 98,
+    "rule_only": 0
+  },
+  "feature_policy": {
+    "target": "machine_failure",
+    "dropped_identifiers": [
+      "udi",
+      "product_id"
+    ],
+    "forbidden_leakage_features": [
+      "twf",
+      "hdf",
+      "pwf",
+      "osf",
+      "rnf"
+    ],
+    "base_features": [
+      "air_temp_k",
+      "process_temp_k",
+      "rot_speed_rpm",
+      "torque_nm",
+      "tool_wear_min",
+      "type"
+    ],
+    "engineered_candidates": {
+      "temp_diff_k": "process - air temperature; heat-dissipation proxy",
+      "power_w": "torque * rpm * 2*pi/60; mechanical power",
+      "wear_x_torque": "tool wear * torque; strain proxy"
+    }
+  }
+}
