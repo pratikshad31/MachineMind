@@ -22,3 +22,6 @@ Thumbs.db
 .vscode/
 
 documents/*.pdf
+
+# Uploaded datasets
+data/uploads/
