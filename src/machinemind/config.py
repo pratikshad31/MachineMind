@@ -18,3 +18,16 @@ RANDOM_SEED = 42
 DATASET_NAME = "AI4I 2020 Predictive Maintenance Dataset"
 DATASET_URL = "https://archive.ics.uci.edu/dataset/601/ai4i"
 DATASET_LICENSE = "CC BY 4.0"
+
+
+# Phase 4: RAG Configuration
+
+DOCUMENTS_DIR = PROJECT_ROOT / "documents"
+
+CHROMA_DIR = PROJECT_ROOT / "chroma_db"
+
+EMBED_MODEL = "all-MiniLM-L6-v2"
+
+COLLECTION_NAME = "machinemind_docs"
+
+MIN_SIMILARITY = 0.40

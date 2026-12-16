@@ -1,0 +1,606 @@
+{
+  "evaluation_question_count": 36,
+  "answerable_question_count": 30,
+  "out_of_scope_question_count": 6,
+  "top_k": 5,
+  "configured_threshold": 0.4,
+  "precision_at_5": 0.5288888888888889,
+  "recall_at_5": 0.9166666666666666,
+  "mrr": 0.85,
+  "threshold_sweep": [
+    {
+      "threshold": 0.2,
+      "answerable_acceptance_rate": 1.0,
+      "oos_rejection_rate": 1.0
+    },
+    {
+      "threshold": 0.25,
+      "answerable_acceptance_rate": 1.0,
+      "oos_rejection_rate": 1.0
+    },
+    {
+      "threshold": 0.3,
+      "answerable_acceptance_rate": 1.0,
+      "oos_rejection_rate": 1.0
+    },
+    {
+      "threshold": 0.35,
+      "answerable_acceptance_rate": 1.0,
+      "oos_rejection_rate": 1.0
+    },
+    {
+      "threshold": 0.4,
+      "answerable_acceptance_rate": 1.0,
+      "oos_rejection_rate": 1.0
+    },
+    {
+      "threshold": 0.45,
+      "answerable_acceptance_rate": 0.9666666666666667,
+      "oos_rejection_rate": 1.0
+    }
+  ],
+  "question_results": [
+    {
+      "question_id": "q01",
+      "expected": [
+        "SYN-01"
+      ],
+      "retrieved": [
+        "SYN-01",
+        "SYN-04"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.5945321321487427,
+      "is_oos": false
+    },
+    {
+      "question_id": "q02",
+      "expected": [
+        "SYN-01"
+      ],
+      "retrieved": [
+        "SYN-04",
+        "SYN-01",
+        "SYN-09"
+      ],
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.5,
+      "sufficient": true,
+      "best_similarity": 0.5617163181304932,
+      "is_oos": false
+    },
+    {
+      "question_id": "q03",
+      "expected": [
+        "SYN-01"
+      ],
+      "retrieved": [
+        "SYN-01",
+        "SYN-04"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.6667245626449585,
+      "is_oos": false
+    },
+    {
+      "question_id": "q04",
+      "expected": [
+        "SYN-01"
+      ],
+      "retrieved": [
+        "SYN-04",
+        "SYN-01",
+        "SYN-09",
+        "SYN-11"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.5,
+      "sufficient": true,
+      "best_similarity": 0.6124391555786133,
+      "is_oos": false
+    },
+    {
+      "question_id": "q05",
+      "expected": [
+        "SYN-02"
+      ],
+      "retrieved": [
+        "SYN-02",
+        "SYN-05",
+        "SYN-07",
+        "SYN-10"
+      ],
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.6229884624481201,
+      "is_oos": false
+    },
+    {
+      "question_id": "q06",
+      "expected": [
+        "SYN-02"
+      ],
+      "retrieved": [
+        "SYN-05",
+        "SYN-09",
+        "SYN-01",
+        "SYN-06",
+        "SYN-07"
+      ],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "reciprocal_rank": 0.0,
+      "sufficient": true,
+      "best_similarity": 0.5746676921844482,
+      "is_oos": false
+    },
+    {
+      "question_id": "q07",
+      "expected": [
+        "SYN-02"
+      ],
+      "retrieved": [
+        "SYN-02",
+        "SYN-07",
+        "SYN-05"
+      ],
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.5381641983985901,
+      "is_oos": false
+    },
+    {
+      "question_id": "q08",
+      "expected": [
+        "SYN-02",
+        "SYN-10"
+      ],
+      "retrieved": [
+        "SYN-02",
+        "SYN-07",
+        "SYN-10",
+        "SYN-05"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.6103382110595703,
+      "is_oos": false
+    },
+    {
+      "question_id": "q09",
+      "expected": [
+        "SYN-03"
+      ],
+      "retrieved": [
+        "SYN-03"
+      ],
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.5410969257354736,
+      "is_oos": false
+    },
+    {
+      "question_id": "q10",
+      "expected": [
+        "SYN-03"
+      ],
+      "retrieved": [
+        "SYN-03",
+        "SYN-07"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.45908498764038086,
+      "is_oos": false
+    },
+    {
+      "question_id": "q11",
+      "expected": [
+        "SYN-03",
+        "SYN-14"
+      ],
+      "retrieved": [
+        "SYN-08",
+        "SYN-03"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 0.5,
+      "reciprocal_rank": 0.5,
+      "sufficient": true,
+      "best_similarity": 0.502651572227478,
+      "is_oos": false
+    },
+    {
+      "question_id": "q12",
+      "expected": [
+        "SYN-04"
+      ],
+      "retrieved": [
+        "SYN-04",
+        "SYN-03",
+        "SYN-13"
+      ],
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.5191951394081116,
+      "is_oos": false
+    },
+    {
+      "question_id": "q13",
+      "expected": [
+        "SYN-04"
+      ],
+      "retrieved": [
+        "SYN-04",
+        "SYN-06",
+        "SYN-07"
+      ],
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.6538703441619873,
+      "is_oos": false
+    },
+    {
+      "question_id": "q14",
+      "expected": [
+        "SYN-04"
+      ],
+      "retrieved": [
+        "SYN-04"
+      ],
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.5152443051338196,
+      "is_oos": false
+    },
+    {
+      "question_id": "q15",
+      "expected": [
+        "SYN-05"
+      ],
+      "retrieved": [
+        "SYN-05",
+        "SYN-06"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.6055223941802979,
+      "is_oos": false
+    },
+    {
+      "question_id": "q16",
+      "expected": [
+        "SYN-05"
+      ],
+      "retrieved": [
+        "SYN-05",
+        "SYN-06",
+        "SYN-09"
+      ],
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.6344057321548462,
+      "is_oos": false
+    },
+    {
+      "question_id": "q17",
+      "expected": [
+        "SYN-05"
+      ],
+      "retrieved": [
+        "SYN-05",
+        "SYN-06"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.7535167932510376,
+      "is_oos": false
+    },
+    {
+      "question_id": "q18",
+      "expected": [
+        "SYN-06"
+      ],
+      "retrieved": [
+        "SYN-06"
+      ],
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.6814152002334595,
+      "is_oos": false
+    },
+    {
+      "question_id": "q19",
+      "expected": [
+        "SYN-06"
+      ],
+      "retrieved": [
+        "SYN-06"
+      ],
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.6850119233131409,
+      "is_oos": false
+    },
+    {
+      "question_id": "q20",
+      "expected": [
+        "SYN-07"
+      ],
+      "retrieved": [
+        "SYN-07",
+        "SYN-02"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.5880851149559021,
+      "is_oos": false
+    },
+    {
+      "question_id": "q21",
+      "expected": [
+        "SYN-07"
+      ],
+      "retrieved": [
+        "SYN-07",
+        "SYN-02",
+        "SYN-05"
+      ],
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.551326334476471,
+      "is_oos": false
+    },
+    {
+      "question_id": "q22",
+      "expected": [
+        "SYN-08"
+      ],
+      "retrieved": [
+        "SYN-08"
+      ],
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.7631931900978088,
+      "is_oos": false
+    },
+    {
+      "question_id": "q23",
+      "expected": [
+        "SYN-08",
+        "SYN-11"
+      ],
+      "retrieved": [
+        "SYN-08",
+        "SYN-11"
+      ],
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.717796266078949,
+      "is_oos": false
+    },
+    {
+      "question_id": "q24",
+      "expected": [
+        "SYN-09"
+      ],
+      "retrieved": [
+        "SYN-09",
+        "SYN-11",
+        "SYN-05",
+        "SYN-08",
+        "SYN-12"
+      ],
+      "precision_at_k": 0.2,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.6071494221687317,
+      "is_oos": false
+    },
+    {
+      "question_id": "q25",
+      "expected": [
+        "SYN-09"
+      ],
+      "retrieved": [
+        "SYN-05",
+        "SYN-09",
+        "SYN-11"
+      ],
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.5,
+      "sufficient": true,
+      "best_similarity": 0.5759437680244446,
+      "is_oos": false
+    },
+    {
+      "question_id": "q26",
+      "expected": [
+        "SYN-10"
+      ],
+      "retrieved": [
+        "SYN-10"
+      ],
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.6361098885536194,
+      "is_oos": false
+    },
+    {
+      "question_id": "q27",
+      "expected": [
+        "SYN-10"
+      ],
+      "retrieved": [
+        "SYN-12",
+        "SYN-10"
+      ],
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.5,
+      "sufficient": true,
+      "best_similarity": 0.43520474433898926,
+      "is_oos": false
+    },
+    {
+      "question_id": "q28",
+      "expected": [
+        "SYN-11"
+      ],
+      "retrieved": [
+        "SYN-11"
+      ],
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.5532441139221191,
+      "is_oos": false
+    },
+    {
+      "question_id": "q29",
+      "expected": [
+        "SYN-12"
+      ],
+      "retrieved": [
+        "SYN-12",
+        "SYN-09",
+        "SYN-11"
+      ],
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "sufficient": true,
+      "best_similarity": 0.5217638611793518,
+      "is_oos": false
+    },
+    {
+      "question_id": "q30",
+      "expected": [
+        "SYN-14"
+      ],
+      "retrieved": [
+        "SYN-08",
+        "SYN-11"
+      ],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "reciprocal_rank": 0.0,
+      "sufficient": true,
+      "best_similarity": 0.48470747470855713,
+      "is_oos": false
+    },
+    {
+      "question_id": "o01",
+      "expected": [],
+      "retrieved": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "reciprocal_rank": 0.0,
+      "sufficient": false,
+      "best_similarity": 0.08967232704162598,
+      "is_oos": true
+    },
+    {
+      "question_id": "o02",
+      "expected": [],
+      "retrieved": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "reciprocal_rank": 0.0,
+      "sufficient": false,
+      "best_similarity": 0.02328568696975708,
+      "is_oos": true
+    },
+    {
+      "question_id": "o03",
+      "expected": [],
+      "retrieved": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "reciprocal_rank": 0.0,
+      "sufficient": false,
+      "best_similarity": 0.15828466415405273,
+      "is_oos": true
+    },
+    {
+      "question_id": "o04",
+      "expected": [],
+      "retrieved": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "reciprocal_rank": 0.0,
+      "sufficient": false,
+      "best_similarity": 0.08027505874633789,
+      "is_oos": true
+    },
+    {
+      "question_id": "o05",
+      "expected": [],
+      "retrieved": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "reciprocal_rank": 0.0,
+      "sufficient": false,
+      "best_similarity": 0.08744263648986816,
+      "is_oos": true
+    },
+    {
+      "question_id": "o06",
+      "expected": [],
+      "retrieved": [],
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "reciprocal_rank": 0.0,
+      "sufficient": false,
+      "best_similarity": 0.12333345413208008,
+      "is_oos": true
+    }
+  ]
+}

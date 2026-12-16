@@ -1,0 +1,23 @@
+{
+  "document_count": 14,
+  "chunk_count": 43,
+  "embedding_model": "all-MiniLM-L6-v2",
+  "collection_name": "machinemind_docs",
+  "indexed_count": 43,
+  "document_ids": [
+    "SYN-01",
+    "SYN-02",
+    "SYN-03",
+    "SYN-04",
+    "SYN-05",
+    "SYN-06",
+    "SYN-07",
+    "SYN-08",
+    "SYN-09",
+    "SYN-10",
+    "SYN-11",
+    "SYN-12",
+    "SYN-13",
+    "SYN-14"
+  ]
+}
