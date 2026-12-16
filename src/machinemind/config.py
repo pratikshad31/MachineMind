@@ -31,3 +31,21 @@ EMBED_MODEL = "all-MiniLM-L6-v2"
 COLLECTION_NAME = "machinemind_docs"
 
 MIN_SIMILARITY = 0.40
+
+import os
+
+OLLAMA_URL = os.environ.get(
+    "OLLAMA_URL",
+    "http://localhost:11434"
+)
+
+OLLAMA_MODEL = os.environ.get(
+    "OLLAMA_MODEL",
+    "qwen2.5:1.5b"
+)
+
+LLM_TIMEOUT_S = float(
+    os.environ.get("LLM_TIMEOUT_S", "180")
+)
+
+MAX_UPLOAD_ROWS = 20_000
