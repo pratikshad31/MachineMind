@@ -282,6 +282,10 @@ def results_csv(
 ):
     up, out = _scored(request, db, upload_id, res)
 
+    out = out.assign(row=out["row"] + 1).rename(
+        columns={"row": "row_number"}
+    )
+
     body = sanitize_frame(out).to_csv(index=False)
 
     return Response(
@@ -292,5 +296,5 @@ def results_csv(
                 f'attachment; filename="results_{up.id}.csv"'
             ),
             "X-Content-Type-Options": "nosniff",
-        },
-    )
+    },
+)

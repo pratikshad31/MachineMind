@@ -74,6 +74,7 @@ def retrieve_maintenance_documents(
 
     hits = []
 
+
     for item in result.get("results", []):
         metadata = item.get("metadata") or {}
         citation = item.get("citation") or {}
@@ -85,6 +86,7 @@ def retrieve_maintenance_documents(
         source = citation.get("source", metadata.get("source", ""))
         page = citation.get("page", metadata.get("page", 0))
         section = citation.get("section", metadata.get("section", ""))
+        doc_type = citation.get("doc_type", metadata.get("doc_type", ""))
 
         chunk_id = (
             metadata.get("chunk_id")
@@ -94,9 +96,15 @@ def retrieve_maintenance_documents(
             ).hexdigest()[:12]
         )
 
+        if page and int(page) > 0:
+            page_text = f"page {page}"
+        else:
+            page_text = "page not available"
+
         citation_text = (
-            f"{title}. Source: {source}. "
-            f"Page: {page}. Section: {section}."
+            f"{title} [{doc_type}] "
+            f"(doc {doc_id}, version v), {page_text}. "
+            f"Source: {source}. Section: {section}."
         )
 
         hits.append(
@@ -109,7 +117,7 @@ def retrieve_maintenance_documents(
                     "source": source,
                     "page": page,
                     "section": section,
-                    "doc_type": metadata.get("doc_type", ""),
+                    "doc_type": doc_type,
                 },
                 citation_text=citation_text,
                 text=document_text,
@@ -117,6 +125,7 @@ def retrieve_maintenance_documents(
         )
 
     return SimpleNamespace(hits=hits)
+
 
 
 # 6. Find similar reference observations

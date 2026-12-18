@@ -1,0 +1,160 @@
+{
+  "timestamp_utc": "2026-12-17T19:19:33+00:00",
+  "api_url": "http://127.0.0.1:8000",
+  "rows_per_upload": 300,
+  "first_run_s": {
+    "upload": 0.061,
+    "predictions": 0.599,
+    "anomalies": 0.377,
+    "analysis": 0.497,
+    "investigation_submit": 0.059,
+    "investigation_total": 0.812,
+    "report_fetch": 0.008,
+    "markdown_fetch": 0.009
+  },
+  "steady_state_s": {
+    "upload": {
+      "n": 4,
+      "min": 0.023,
+      "median": 0.025,
+      "max": 0.031
+    },
+    "predictions": {
+      "n": 4,
+      "min": 0.355,
+      "median": 0.409,
+      "max": 0.513
+    },
+    "anomalies": {
+      "n": 4,
+      "min": 0.319,
+      "median": 0.375,
+      "max": 0.495
+    },
+    "analysis": {
+      "n": 4,
+      "min": 0.377,
+      "median": 0.587,
+      "max": 0.783
+    },
+    "investigation_submit": {
+      "n": 4,
+      "min": 0.017,
+      "median": 0.02,
+      "max": 0.026
+    },
+    "investigation_total": {
+      "n": 4,
+      "min": 0.701,
+      "median": 0.824,
+      "max": 1.188
+    },
+    "report_fetch": {
+      "n": 4,
+      "min": 0.007,
+      "median": 0.007,
+      "max": 0.01
+    },
+    "markdown_fetch": {
+      "n": 4,
+      "min": 0.007,
+      "median": 0.009,
+      "max": 0.016
+    }
+  },
+  "server_lifecycle_s": {
+    "n": 4,
+    "min": 0.649,
+    "median": 0.69,
+    "max": 0.983
+  },
+  "note": "first run is a cold start only if the API was not used since it started",
+  "injection": [
+    {
+      "case": "no API key",
+      "expected": 401,
+      "got": 401,
+      "pass": true
+    },
+    {
+      "case": "wrong API key",
+      "expected": 401,
+      "got": 401,
+      "pass": true
+    },
+    {
+      "case": "non-csv extension",
+      "expected": 415,
+      "got": 415,
+      "pass": true
+    },
+    {
+      "case": "missing column",
+      "expected": 422,
+      "got": 422,
+      "pass": true
+    },
+    {
+      "case": "binary content",
+      "expected": 422,
+      "got": 422,
+      "pass": true
+    },
+    {
+      "case": "oversize (> 5 MB)",
+      "expected": 413,
+      "got": 413,
+      "pass": true
+    },
+    {
+      "case": "machine_id injection",
+      "expected": 422,
+      "got": 422,
+      "pass": true
+    },
+    {
+      "case": "unknown upload id",
+      "expected": 404,
+      "got": 404,
+      "pass": true
+    },
+    {
+      "case": "malformed upload id",
+      "expected": 422,
+      "got": 422,
+      "pass": true
+    },
+    {
+      "case": "row_index out of range",
+      "expected": 422,
+      "got": 422,
+      "pass": true
+    },
+    {
+      "case": "unknown report id",
+      "expected": 404,
+      "got": 404,
+      "pass": true
+    },
+    {
+      "case": "history filter injection",
+      "expected": 422,
+      "got": 422,
+      "pass": true
+    }
+  ],
+  "concurrency": {
+    "submitted": 3,
+    "accepted": 3,
+    "rejected_429": 0,
+    "all_succeeded": true,
+    "lifecycle_interval_overlaps": 2,
+    "submission_to_started_s": {
+      "n": 3,
+      "min": 0.021,
+      "median": 0.031,
+      "max": 0.191
+    },
+    "wall_s": 2.55
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "config": {
+    "split": "validation (threshold tuned here: optimistic)",
+    "mode": "template",
+    "n_failures": 51,
+    "n_non_failures": 100
+  },
+  "resources_load_s": 0.61,
+  "cold_start_investigation_s": 22.6,
+  "routing_violations": 0,
+  "report_check_failures": 0,
+  "report_check_examples": [],
+  "investigated": {
+    "failures": {
+      "k": 48,
+      "n": 51,
+      "rate": 0.941,
+      "wilson95": [
+        0.841,
+        0.98
+      ]
+    },
+    "non_failures": {
+      "k": 6,
+      "n": 100,
+      "rate": 0.06,
+      "wilson95": [
+        0.028,
+        0.125
+      ]
+    }
+  },
+  "evidence_levels": {
+    "failures": {
+      "supported": 12,
+      "limited": 34,
+      "insufficient": 2,
+      "none_triggered": 3
+    },
+    "non_failures": {
+      "none_triggered": 94,
+      "limited": 3,
+      "supported": 2,
+      "insufficient": 1
+    }
+  },
+  "retrieval_unavailable": 0,
+  "explanations_unavailable": 0,
+  "triggered_without_sources": 0,
+  "hint_alignment": {
+    "twf": {
+      "n": 5,
+      "investigated": 4,
+      "hint_hit": 4
+    },
+    "hdf": {
+      "n": 24,
+      "investigated": 24,
+      "hint_hit": 22
+    },
+    "pwf": {
+      "n": 10,
+      "investigated": 10,
+      "hint_hit": 10
+    },
+    "osf": {
+      "n": 12,
+      "investigated": 12,
+      "hint_hit": 12
+    }
+  },
+  "latency_s": {
+    "total": {
+      "median": 0.325,
+      "p95": 0.761,
+      "max": 8.61
+    },
+    "nodes": {
+      "validate_input": {
+        "n": 151,
+        "median": 0.0054,
+        "max": 0.0786
+      },
+      "predict": {
+        "n": 151,
+        "median": 0.2714,
+        "max": 3.3007
+      },
+      "detect_anomalies": {
+        "n": 151,
+        "median": 0.0202,
+        "max": 1.969
+      },
+      "explain": {
+        "n": 151,
+        "median": 0.0175,
+        "max": 0.2282
+      },
+      "assess_risk": {
+        "n": 151,
+        "median": 0.0,
+        "max": 0.0
+      },
+      "investigate_measurements": {
+        "n": 54,
+        "median": 0.0025,
+        "max": 0.0326
+      },
+      "retrieve_docs": {
+        "n": 54,
+        "median": 0.0964,
+        "max": 4.2948
+      },
+      "retrieve_similar": {
+        "n": 54,
+        "median": 0.0049,
+        "max": 0.0206
+      },
+      "validate_evidence": {
+        "n": 151,
+        "median": 0.0,
+        "max": 0.0
+      },
+      "generate_report": {
+        "n": 151,
+        "median": 0.0004,
+        "max": 0.0496
+      }
+    }
+  }
+}
