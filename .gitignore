@@ -27,3 +27,7 @@ documents/*.pdf
 data/uploads/
 
 .streamlit/secrets.toml
+# Private evaluation and review files
+reports/review/
+reports/phase5_agent_eval.json
+reports/phase5_sample_report.json
